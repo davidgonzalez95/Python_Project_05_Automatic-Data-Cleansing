@@ -1,0 +1,12 @@
+{
+  "text_columns": ["customer_name", "status"],
+  "date_columns": ["order_date"],
+  "key_columns": ["order_id"],
+  "rules": {
+    "order_id": {"type": "numeric", "required": true},
+    "customer_name": {"required": true},
+    "order_date": {"type": "date", "min": "2020-01-01", "max": "2025-12-31", "required": true},
+    "amount": {"type": "numeric", "min": 0, "max": 10000, "required": true},
+    "status": {"allowed": ["paid", "pending", "cancelled"]}
+  }
+}

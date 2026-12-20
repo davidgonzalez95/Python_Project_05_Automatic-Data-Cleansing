@@ -1,0 +1,10 @@
+Order ID, Customer Name ,Order Date,Amount,Status
+1001,  Ana   García,2025-01-03,120.50,Paid
+1002,luis MARTÍN,2025-01-04,89.90,paid
+1003,Marta  Ruiz ,2025-01-04,,Pending
+1003,Marta  Ruiz ,2025-01-04,,Pending
+1004,Jorge Pérez,2025-13-01,45.00,PAID
+1005,,2025-01-07,-20.00,cancelled
+1006,Sara López,2025-01-08,15000,Refunded
+1007,Pablo Díaz,not a date,abc,Paid
+1008,  ,2025-01-09,60.25,pending
