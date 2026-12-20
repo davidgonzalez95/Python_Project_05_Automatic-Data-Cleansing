@@ -7,17 +7,22 @@ its quality before and after. It runs as a library or from the command line.
 ## Table of Contents
 
 1. [Why](#why)
-2. [Project Structure](#project-structure)
-3. [Quick Start](#quick-start)
-4. [Components](#components)
-5. [Example Run](#example-run)
-6. [Tests](#tests)
+2. [Architecture](#architecture)
+3. [Project Structure](#project-structure)
+4. [Quick Start](#quick-start)
+5. [Components](#components)
+6. [Example Run](#example-run)
+7. [Tests](#tests)
 
 ## Why
 
 Most cleaning code is rewritten for every new dataset. Here each step is a plain function
 (`DataFrame -> DataFrame`) that never modifies its input, the rules live in a JSON file instead of in the
 code, and every run leaves a report that says what changed and what is still wrong.
+
+## Architecture
+
+<img src="Pictures/Architecture_Project_05.png" alt="image" width="550" height="auto">
 
 ## Project Structure
 
